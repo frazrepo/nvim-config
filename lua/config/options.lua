@@ -97,6 +97,9 @@ end
 local is_gui = vim.g.neovide or vim.fn.has('gui_running') == 1
 if is_gui then
     opt.guifont = "FiraCode Nerd Font Mono:h12"
+    if vim.g.neovide then
+        opt.background = "dark"
+    end
     vim.g.neovide_cursor_animation_length = 0.02
     vim.g.neovide_cursor_trail_length = 0
     vim.g.neovide_remember_window_size = true
